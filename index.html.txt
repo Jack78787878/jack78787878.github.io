@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HSN International Trading | Global Import Export Company | Sourcing, Shipping, Consumer Goods, Urea Sugar Copper Concentrate African Metals | Offices Guangzhou China & Lahore Pakistan">
+    <meta name="keywords" content="HSN International Trading, import export, sourcing shipping, urea, sugar, copper concentrate, african metals, clothing electronics wholesale, vapes supplements, Guangzhou trade, Lahore trade">
+    <title>HSN International Trading | Global Import & Export China Pakistan Africa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {font-family: 'Montserrat', sans-serif;}
+        h1,h2,h3,.gold-text {font-family: 'Playfair Display', serif;}
+        .hero-bg {background: linear-gradient(rgba(10,35,66,0.85), rgba(10,35,66,0.85)), url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=4.0.3&auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; background-attachment: fixed;}
+        .commodity-bg {background: linear-gradient(rgba(10,35,66,0.9), rgba(10,35,66,0.9)), url('https://images.unsplash.com/photo-1551872141-1b11577a105a?ixlib=4.0.3&auto=format&fit=crop&w=1920&q=80'); background-size: cover;}
+        .gold-btn {background-color: #D4AF37; transition: all 0.3s ease;}
+        .gold-btn:hover {background-color: #b8942e; transform: translateY(-3px);}
+        .nav-sticky {background-color: #0A2342; box-shadow: 0 2px 15px rgba(0,0,0,0.2);}
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- Navigation Bar -->
+<nav class="w-full fixed top-0 z-50 nav-sticky">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="#" class="text-white text-2xl font-bold gold-text">HSN INTERNATIONAL TRADING</a>
+        <div class="hidden md:flex gap-8 text-white font-semibold">
+            <a href="#home" class="hover:text-[#D4AF37]">Home</a>
+            <a href="#about" class="hover:text-[#D4AF37]">About Us</a>
+            <a href="#services" class="hover:text-[#D4AF37]">Services</a>
+            <a href="#products" class="hover:text-[#D4AF37]">Products</a>
+            <a href="#network" class="hover:text-[#D4AF37]">Global Network</a>
+            <a href="#contact" class="hover:text-[#D4AF37]">Contact</a>
+        </div>
+        <button class="md:hidden text-white text-2xl"><i class="fas fa-bars"></i></button>
+    </div>
+</nav>
+
+<!-- Hero Homepage Section -->
+<section id="home" class="hero-bg min-h-screen flex items-center pt-24">
+    <div class="container mx-auto px-6 py-20 text-white">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6 gold-text leading-tight">HSN International Trading<br>Global Import & Export Solutions</h1>
+        <p class="text-xl md:text-2xl mb-8 max-w-3xl opacity-90">Premium Sourcing | Full Logistics Shipping | Consumer Wholesale Goods | Bulk Industrial Commodities | Direct Supply from China, Pakistan & Africa</p>
+        <div class="flex flex-wrap gap-4">
+            <a href="#products" class="gold-btn text-white px-8 py-4 rounded-lg font-bold">View Our Product Range</a>
+            <a href="#contact" class="border-2 border-[#D4AF37] text-[#D4AF37] px-8 py-4 rounded-lg font-bold hover:bg-[#D4AF37] hover:text-white transition">B2B Inquiry Now</a>
+        </div>
+        <div class="mt-12 grid md:grid-cols-3 gap-6">
+            <div class="bg-white/10 p-6 rounded-lg backdrop-blur-sm">
+                <i class="fas fa-building text-[#D4AF37] text-3xl mb-4"></i>
+                <h3 class="text-xl font-bold">Guangzhou China Office</h3>
+            </div>
+            <div class="bg-white/10 p-6 rounded-lg backdrop-blur-sm">
+                <i class="fas fa-warehouse text-[#D4AF37] text-3xl mb-4"></i>
+                <h3 class="text-xl font-bold">Lahore Pakistan Office</h3>
+            </div>
+            <div class="bg-white/10 p-6 rounded-lg backdrop-blur-sm">
+                <i class="fas fa-gem text-[#D4AF37] text-3xl mb-4"></i>
+                <h3 class="text-xl font-bold">Africa Mineral & Commodity Sourcing</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Us Section -->
+<section id="about" class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-[#0A2342] gold-text">About HSN International Trading</h2>
+        <div class="w-24 h-1 bg-[#D4AF37] mx-auto mb-12"></div>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?ixlib=4.0.3&auto=format&fit=crop&w=900&q=80" alt="Global Trade Ports" class="rounded-lg shadow-2xl w-full">
+            </div>
+            <div>
+                <p class="text-lg mb-6 leading-relaxed"><strong>HSN International Trading</strong> is a leading international import & export enterprise with dual headquarters in <strong>Guangzhou, China</strong> and <strong>Lahore, Pakistan</strong>. We specialize in end-to-end product sourcing, global freight shipping, custom clearance, and bulk commodity trading across Asia and Africa.</p>
+                <p class="text-lg mb-6 leading-relaxed">Our African supply chain network provides direct access to industrial minerals, metals and agricultural commodities, while our China division supplies premium consumer wholesale goods for global retailers and distributors worldwide.</p>
+                <ul class="space-y-3 text-lg">
+                    <li><i class="fas fa-check text-[#D4AF37] mr-2"></i> Verified Global Suppliers & Mining Partners</li>
+                    <li><i class="fas fa-check text-[#D4AF37] mr-2"></i> Full Container Shipping & Air Freight Services</li>
+                    <li><i class="fas fa-check text-[#D4AF37] mr-2"></i> B2B Bulk Orders & Wholesale Contracts</li>
+                    <li><i class="fas fa-check text-[#D4AF37] mr-2"></i> Multi-Country Custom Clearance Support</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Our Services Section -->
+<section id="services" class="py-20 bg-gray-100">
+    <div class="container mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-[#0A2342] gold-text">Our Core Services</h2>
+        <div class="w-24 h-1 bg-[#D4AF37] mx-auto mb-12"></div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-lg shadow-xl hover:shadow-2xl transition">
+                <i class="fas fa-search-dollar text-[#0A2342] text-4xl mb-6"></i>
+                <h3 class="text-2xl font-bold mb-4">Global Product Sourcing</h3>
+                <p>Direct factory sourcing from China, Pakistan & Africa for all consumer goods, minerals and agricultural commodities with full quality inspection.</p>
+            </div>
+            <div class="bg-white p-8 rounded-lg shadow-xl hover:shadow-2xl transition">
+                <i class="fas fa-ship text-[#0A2342] text-4xl mb-6"></i>
+                <h3 class="text-2xl font-bold mb-4">Shipping & Logistics</h3>
+                <p>Sea freight, air freight, container loading, warehousing, door-to-door delivery and international custom clearance worldwide.</p>
+            </div>
+            <div class="bg-white p-8 rounded-lg shadow-xl hover:shadow-2xl transition">
+                <i class="fas fa-file-contract text-[#0A2342] text-4xl mb-6"></i>
+                <h3 class="text-2xl font-bold mb-4">B2B Contract Trading</h3>
+                <p>Formal bulk supply contracts for urea, sugar, copper concentrate, metals and wholesale consumer goods with full trade documentation.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Products Catalog Section -->
+<section id="products" class="commodity-bg py-20 text-white">
+    <div class="container mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 gold-text">Our Full Product Portfolio</h2>
+        <div class="w-24 h-1 bg-[#D4AF37] mx-auto mb-12"></div>
+        
+        <div class="grid md:grid-cols-2 gap-12">
+            <!-- Consumer Wholesale Goods -->
+            <div class="bg-white/10 p-8 rounded-lg backdrop-blur-sm">
+                <h3 class="text-2xl font-bold mb-6 text-[#D4AF37]">Consumer Wholesale Goods</h3>
+                <ul class="space-y-4 text-lg">
+                    <li><i class="fas fa-tshirt text-[#D4AF37] mr-3"></i> Premium Clothing & Apparel</li>
+                    <li><i class="fas fa-mobile-alt text-[#D4AF37] mr-3"></i> Electronics & Smart Devices</li>
+                    <li><i class="fas fa-lightbulb text-[#D4AF37] mr-3"></i> New Tech Gadgets</li>
+                    <li><i class="fas fa-dumbbell text-[#D4AF37] mr-3"></i> Sports Nutrition & Supplements</li>
+                    <li><i class="fas fa-smoking text-[#D4AF37] mr-3"></i> Electric Vapes & Accessories</li>
+                </ul>
+            </div>
+
+            <!-- Bulk Industrial Commodities -->
+            <div class="bg-white/10 p-8 rounded-lg backdrop-blur-sm">
+                <h3 class="text-2xl font-bold mb-6 text-[#D4AF37]">Bulk Industrial & Agricultural Commodities</h3>
+                <ul class="space-y-4 text-lg">
+                    <li><i class="fas fa-seedling text-[#D4AF37] mr-3"></i> Urea Fertilizer (Bulk Global Supply)</li>
+                    <li><i class="fas fa-cubes text-[#D4AF37] mr-3"></i> Refined Raw Sugar</li>
+                    <li><i class="fas fa-gold text-[#D4AF37] mr-3"></i> Copper Concentrate & Copper Ores</li>
+                    <li><i class="fas fa-mountain text-[#D4AF37] mr-3"></i> All African Minerals & Base Metals</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Global Network Section -->
+<section id="network" class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-[#0A2342] gold-text">HSN Global Office & Sourcing Network</h2>
+        <div class="w-24 h-1 bg-[#D4AF37] mx-auto mb-12"></div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="border border-[#0A2342] p-8 rounded-lg text-center">
+                <i class="fas fa-map-marker-alt text-[#D4AF37] text-4xl mb-4"></i>
+                <h3 class="text-xl font-bold mb-3">Guangzhou, China Office</h3>
+                <p>Main sourcing hub for electronics, clothing, gadgets & full China logistics support</p>
+            </div>
+            <div class="border border-[#0A2342] p-8 rounded-lg text-center">
+                <i class="fas fa-map-marker-alt text-[#D4AF37] text-4xl mb-4"></i>
+                <h3 class="text-xl font-bold mb-3">Lahore, Pakistan Office</h3>
+                <p>Regional sales, client support & cross-border trade coordination for South Asia</p>
+            </div>
+            <div class="border border-[#0A2342] p-8 rounded-lg text-center">
+                <i class="fas fa-map-marker-alt text-[#D4AF37] text-4xl mb-4"></i>
+                <h3 class="text-xl font-bold mb-3">Africa Sourcing Hubs</h3>
+                <p>Direct mining partnerships for copper concentrate, metals & mineral bulk commodities</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-20 bg-[#0A2342] text-white">
+    <div class="container mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 gold-text">B2B Business Inquiry | HSN International Trading</h2>
+        <div class="w-24 h-1 bg-[#D4AF37] mx-auto mb-12"></div>
+        <div class="grid md:grid-cols-2 gap-12">
+            <div>
+                <h3 class="text-2xl font-bold mb-6">Our Office Addresses</h3>
+                <div class="mb-6">
+                    <h4 class="text-xl text-[#D4AF37]">Guangzhou China Office</h4>
+                    <p>Guangzhou International Trade Port, Baiyun District, Guangzhou City, China</p>
+                </div>
+                <div class="mb-6">
+                    <h4 class="text-xl text-[#D4AF37]">Lahore Pakistan Office</h4>
+                    <p>Main Boulevard, Johar Town, Lahore, Punjab, Pakistan</p>
+                </div>
+                <div class="space-y-4 mt-8">
+                    <a href="https://wa.me/yournumber" class="flex items-center gap-3 text-lg"><i class="fab fa-whatsapp text-[#D4AF37] text-2xl"></i> Direct WhatsApp B2B Chat</a>
+                    <a href="mailto:business@hsninternationaltrading.com" class="flex items-center gap-3 text-lg"><i class="fas fa-envelope text-[#D4AF37] text-2xl"></i> Official HSN Business Email</a>
+                    <a href="tel:+yourphone" class="flex items-center gap-3 text-lg"><i class="fas fa-phone text-[#D4AF37] text-2xl"></i> International Business Call</a>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-lg">
+                <h3 class="text-2xl font-bold mb-6 text-[#0A2342]">Send Inquiry to HSN International Trading</h3>
+                <form class="space-y-4">
+                    <input type="text" placeholder="Your Company Name" class="w-full p-3 border rounded-lg focus:border-[#D4AF37] outline-none">
+                    <input type="text" placeholder="Your Full Name" class="w-full p-3 border rounded-lg focus:border-[#D4AF37] outline-none">
+                    <input type="email" placeholder="Official Business Email" class="w-full p-3 border rounded-lg focus:border-[#D4AF37] outline-none">
+                    <textarea rows="4" placeholder="Write your inquiry (Product / Bulk Quantity / Shipping Requirement)" class="w-full p-3 border rounded-lg focus:border-[#D4AF37] outline-none"></textarea>
+                    <button type="submit" class="gold-btn w-full py-4 text-white font-bold rounded-lg"> Submit B2B Inquiry to HSN</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-black text-white py-8 text-center">
+    <div class="container mx-auto px-6">
+        <p class="mb-2">&copy; 2025 HSN International Trading | Global Import Export China Pakistan Africa</p>
+        <p class="opacity-70">All Trade Contracts & Bulk Supply Offers Are Formal B2B Agreements | Dual Offices Guangzhou & Lahore</p>
+    </div>
+</footer>
+
+</body>
+</html>
